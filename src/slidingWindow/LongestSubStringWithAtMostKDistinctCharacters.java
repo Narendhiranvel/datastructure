@@ -70,8 +70,8 @@ public class LongestSubStringWithAtMostKDistinctCharacters {
     public static void main(String[] args) {
         Solution solution = new Solution();
 
-//        check(solution, "eceba", 2, 3);
-//        check(solution, "aa", 1, 2);
+        check(solution, "eceba", 2, 3);
+        check(solution, "aa", 1, 2);
         check(solution, "ecaelliimme", 2, 4);
         check(solution, "abc", 0, 0);
         check(solution, "aaaa", 2, 4);
@@ -85,3 +85,6 @@ public class LongestSubStringWithAtMostKDistinctCharacters {
                 input, k, expected, actual, actual == expected ? "PASS" : "FAIL");
     }
 }
+
+//Time Complexity: O(n)
+//Space Complexity: O(k + 1)
