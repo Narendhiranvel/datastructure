@@ -1,5 +1,5 @@
 package slidingWindow;
-//https://leetcode.com/problems/longest-repeating-character-replacement/submissions/1935029819/
+//https://leetcode.com/problems/longest-repeating-character-replacement/description/
 
 public class LongestRepeatingCharReplacement {
 
