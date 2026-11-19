@@ -1,5 +1,5 @@
 package string;
-//https://leetcode.com/problems/isomorphic-strings/
+//https://leetcode.com/problems/isomorphic-strings/description/
 
 import java.util.HashMap;
 
