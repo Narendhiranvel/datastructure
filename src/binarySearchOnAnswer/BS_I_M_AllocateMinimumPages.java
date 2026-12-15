@@ -37,19 +37,19 @@ public class BS_I_M_AllocateMinimumPages {
 
         private boolean canAllocate(int[] arr, int k, long maxPages) {
 
-            int students = 1;
-            long pagesSum = 0;
+            int student = 1;
+            int pagesSum = 0;
 
-            for (int page : arr) {
+            for (int i = 0; i < arr.length; i++) {
 
-                if (pagesSum + page <= maxPages) {
-                    pagesSum = pagesSum + page;
-                } else {
-                    students++;
-                    pagesSum = page;
+                if (pagesSum + arr[i] > maxPages) {
+                    student++;
+                    pagesSum = 0;
                 }
+
+                pagesSum += arr[i];
             }
-            return students <= k;
+            return student <= k;
         }
     }
 
