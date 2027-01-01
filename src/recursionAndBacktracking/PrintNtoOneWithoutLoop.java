@@ -6,12 +6,12 @@ public class PrintNtoOneWithoutLoop {
     static class Solution {
 
         void printNos(int N) {
-            // print current number
-            System.out.print(N + " ");
-            // recursive call until 1
-            if (N != 1) {
-                printNos(N - 1);
-            }
+
+            if(N == 0) return;
+
+            System.out.print(N+" ");
+
+            printNos(N-1);
         }
     }
 
